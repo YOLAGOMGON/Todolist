@@ -1,0 +1,70 @@
+.card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.card__status {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.card__time {
+  font-family: var(--mono);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.card__button {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+  font: inherit;
+}
+
+.card__button:hover {
+  opacity: 0.9;
+}
+
+.card__button--ghost {
+  background: transparent;
+  color: var(--text-h);
+  border: 1px solid var(--border);
+}
+
+.card--pending {
+  border-left: 6px solid #9ca3af;
+}
+
+.card--inProgress {
+  border-left: 6px solid #2563eb;
+}
+
+.card--done {
+  border-left: 6px solid #16a34a;
+  opacity: 0.9;
+}
